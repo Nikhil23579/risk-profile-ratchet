@@ -1,0 +1,175 @@
+{
+  "fragments": [
+    {
+      "fragment_id": "maya-kyc",
+      "source": "kyc",
+      "identities": {
+        "customer": "CUST-MAYA",
+        "email": "maya@example.com",
+        "phone": "+15550001111"
+      },
+      "attributes": {
+        "risk_profile": "conservative",
+        "risk_basis": "verified_assessment",
+        "risk_assessed_at": 1782720000,
+        "accredited_status": "self_attested",
+        "horizon_years": 3,
+        "liquidity_need": "high",
+        "consent_marketing": true,
+        "account_types": [
+          "brokerage"
+        ]
+      },
+      "timestamp": 1782720000
+    },
+    {
+      "fragment_id": "maya-retirement",
+      "source": "retirement",
+      "identities": {
+        "customer": "CUST-MAYA",
+        "email": "maya@example.com"
+      },
+      "attributes": {
+        "risk_profile": "conservative",
+        "risk_basis": "verified_assessment",
+        "risk_assessed_at": 1774080000,
+        "horizon_years": 3,
+        "liquidity_need": "high",
+        "consent_marketing": true,
+        "account_types": [
+          "401k"
+        ]
+      },
+      "timestamp": 1774080000
+    },
+    {
+      "fragment_id": "maya-web",
+      "source": "web",
+      "identities": {
+        "ECID": "ECID-tablet-home",
+        "email": "maya@example.com"
+      },
+      "attributes": {
+        "risk_profile": "aggressive",
+        "risk_basis": "self_reported",
+        "risk_assessed_at": 1799913600,
+        "consent_marketing": true
+      },
+      "timestamp": 1799913600
+    },
+    {
+      "fragment_id": "maya-household",
+      "source": "brokerage",
+      "identities": {
+        "customer": "CUST-MAYA",
+        "email": "maya-dev-home@example.com"
+      },
+      "attributes": {},
+      "timestamp": 1794816000
+    },
+    {
+      "fragment_id": "dev-kyc",
+      "source": "kyc",
+      "identities": {
+        "customer": "CUST-DEV",
+        "email": "dev@example.com",
+        "phone": "+15550002222"
+      },
+      "attributes": {
+        "risk_profile": "aggressive",
+        "risk_basis": "verified_assessment",
+        "risk_assessed_at": 1791360000,
+        "accredited_status": "verified",
+        "accredited_verified_at": 1792224000,
+        "horizon_years": 15,
+        "liquidity_need": "low",
+        "consent_marketing": true,
+        "account_types": [
+          "brokerage",
+          "ira"
+        ]
+      },
+      "timestamp": 1791360000
+    },
+    {
+      "fragment_id": "dev-web",
+      "source": "web",
+      "identities": {
+        "ECID": "ECID-tablet-home",
+        "email": "dev@example.com"
+      },
+      "attributes": {
+        "risk_profile": "aggressive",
+        "risk_basis": "inferred",
+        "risk_assessed_at": 1799913600,
+        "consent_marketing": true
+      },
+      "timestamp": 1799913600
+    },
+    {
+      "fragment_id": "dev-household",
+      "source": "brokerage",
+      "identities": {
+        "customer": "CUST-DEV",
+        "email": "maya-dev-home@example.com"
+      },
+      "attributes": {},
+      "timestamp": 1794816000
+    },
+    {
+      "fragment_id": "tablet-anon",
+      "source": "web",
+      "identities": {
+        "ECID": "ECID-tablet-home"
+      },
+      "attributes": {
+        "risk_profile": "aggressive",
+        "risk_basis": "inferred",
+        "risk_assessed_at": 1799996400,
+        "consent_marketing": true
+      },
+      "timestamp": 1799996400
+    },
+    {
+      "fragment_id": "priya-kyc",
+      "source": "kyc",
+      "identities": {
+        "customer": "CUST-PRIYA",
+        "email": "priya@example.com"
+      },
+      "attributes": {
+        "risk_profile": "moderate",
+        "risk_basis": "verified_assessment",
+        "risk_assessed_at": 1765440000,
+        "accredited_status": "none",
+        "horizon_years": 10,
+        "liquidity_need": "low",
+        "consent_marketing": true,
+        "account_types": [
+          "brokerage"
+        ]
+      },
+      "timestamp": 1765440000
+    },
+    {
+      "fragment_id": "priya-advisory",
+      "source": "advisory",
+      "identities": {
+        "customer": "CUST-PRIYA",
+        "email": "priya@example.com"
+      },
+      "attributes": {
+        "risk_profile": "growth",
+        "risk_basis": "verified_reassessment",
+        "risk_assessed_at": 1798272000,
+        "horizon_years": 10,
+        "liquidity_need": "low",
+        "consent_marketing": true,
+        "account_types": [
+          "advisory"
+        ]
+      },
+      "timestamp": 1798272000
+    }
+  ]
+}
